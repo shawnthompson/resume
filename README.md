@@ -33,6 +33,16 @@ Dedicated web developer with experience in leading projects and coaching staff t
 
 ## Work experience
 
+### March 2021 – present — Shared Services Canada (SSC) — Digital accessibility and inclusive design
+
+**IT-03 (previously CS-03), technical specialist — position title and current appointment details to confirm before publication**
+
+- Seconded from Employment and Social Development Canada from March 2021 to March 2023; appointed indeterminately to Shared Services Canada on April 3, 2023.
+- Contribute to the Digital Accessibility Toolkit, providing digital accessibility guidance and maintaining accessible bilingual web content and tools.
+- Develop and maintain Government of Canada accessibility-related websites and web applications, including the Accessibility Requirements Wizard.
+- Work with JavaScript, Node.js, Eleventy, GitHub, and Azure services to support accessible digital services.
+- Collaborate across technical and accessibility teams on inclusive design and accessibility standards.
+
 ### February 2020 - February 2021 --- Employment and Social Development Canada (ESDC) --- Montreal, Que.
 
 Web Accessibility Technical Advisor CS03 --- Innovation, Information and Technology Branch (IITB) --- IT Accessibility office
